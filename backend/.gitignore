@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python compiled files
+*.pyc
+__pycache__/
+
+# Instance folder for Flask
+instance/
+
+# Test-related files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Editor/IDE specific files (example for VS Code)
+.vscode/
+
+# Environment variables
+.env
